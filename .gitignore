@@ -1,0 +1,5 @@
+node_modules/
+.npm-cache/
+.vscode-test/
+*.vsix
+out/

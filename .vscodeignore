@@ -1,0 +1,10 @@
+.vscode/**
+src/**
+node_modules/**
+.npm-cache/**
+.vscode-test/**
+tests/**
+tsconfig.json
+package-lock.json
+**/*.map
+**/*.ts
